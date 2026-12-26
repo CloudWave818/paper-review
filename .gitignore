@@ -1,0 +1,13 @@
+/*
+!/README.md
+!/.gitignore
+!/SKILL.md
+!/agents/
+!/references/
+!/assets/
+/agents/*
+!/agents/openai.yaml
+/references/*
+!/references/*.md
+/assets/*
+!/assets/icon.svg
