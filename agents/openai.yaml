@@ -1,0 +1,13 @@
+interface:
+  display_name: Paper Review 论文审稿
+  short_description: 独立审稿、核对实验与公式、定点修改并复审，保留原始论文工程
+  default_prompt: 用 $paper-review 审阅当前论文，列出有原文依据的主要问题和最小修改方案。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
